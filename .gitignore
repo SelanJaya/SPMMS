@@ -1,3 +1,6 @@
 /WebApplication1/nbproject/private/
 /WebApplication1/build/
 
+/WebApplication1/dist/
+
+/WebApplication1/src/java/Service/Email.properties
