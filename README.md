@@ -72,7 +72,9 @@ Integrates with the Gmail API to support automated email notifications and proje
 
 ## System Architecture
 
-SPMMS adopts a four-layer Model-View-Controller (MVC) architecture to separate application responsibilities and improve maintainability.
+SPMMS adopts a four-layer Model-View-Controller (MVC) architecture, separating application responsibilities into distinct layers to improve modularity, maintainability, and overall system organization. The following diagram illustrates the system's architecture and the interactions between its layers.
+
+![Architecture Diagram](<img width="1064" height="494" alt="SPMMSArchitectralDiagram drawio " src="https://github.com/user-attachments/assets/137fbfd9-a6c1-4e7f-9684-b3268cd1374d" />)
 
 | Layer | Responsibility |
 |---|---|
@@ -83,6 +85,16 @@ SPMMS adopts a four-layer Model-View-Controller (MVC) architecture to separate a
 
 The application uses a modular structure to separate presentation, request handling, business logic, and database operations.
 
+## Database Design
+
+The Entity Relationship Diagram (ERD) illustrates the database structure of SPMMS, including its entities, attributes, primary keys, foreign keys, and relationships.
+
+![SPMMS Entity Relationship Diagram](<img width="1711" height="1554" alt="SPMMSERD" src="https://github.com/user-attachments/assets/7b4e75ac-c8ae-4b21-b1eb-78e961dea7aa" />)
+
+## Technology Stack
+
+# Smart Project Milestone Management System (SPMMS)
+
 ## Technology Stack
 
 | Category | Technology |
@@ -90,7 +102,7 @@ The application uses a modular structure to separate presentation, request handl
 | Programming Language | Java |
 | Server-side Rendering | JavaServer Pages (JSP) |
 | Web Controller | Java Servlets |
-| Frontend | HTML, CSS, JavaScript |
+| Frontend | HTML, CSS, JavaScript, Bootstrap |
 | Data Representation | JavaBeans |
 | Database Access | Data Access Object (DAO) |
 | Database | MySQL |
@@ -98,6 +110,14 @@ The application uses a modular structure to separate presentation, request handl
 | External API | Gmail API |
 | Risk Prediction Service | Python Flask REST API |
 | Architecture | Four-layer MVC |
+
+## Machine Learning Integration
+
+SPMMS integrates a Python Flask REST API to expose the machine learning model to the system. This allows SPMMS to communicate with the model through API requests and obtain project risk predictions.
+
+## External API Integration
+
+- **Gmail API:** Used to support automated email notifications within the system.
 
 ## Development Methodology
 
