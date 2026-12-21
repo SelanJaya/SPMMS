@@ -85,41 +85,93 @@ SPMMS adopts a four-layer Model-View-Controller (MVC) architecture, separating a
 
 The application uses a modular structure to separate presentation, request handling, business logic, and database operations.
 
+
 ## Application Interfaces
 
-The following screenshots showcase the user interfaces of SPMMS and highlight its core functionalities, including project management, product backlog refinement, sprint scheduling, task management, and project analytics.
+The following screenshots showcase the user interfaces of SPMMS, demonstrating its role-based dashboards and core functionalities for managing Agile Scrum projects, from project planning and backlog refinement to sprint execution and performance monitoring.
 
-### 1. Dashboard
+### 1. Role-Based Dashboards
+
+SPMMS provides dedicated dashboards for different Scrum team roles, displaying relevant project information, activities, and functionalities according to each user's responsibilities.
+
+**Project Manager Dashboard**
+
+Provides an overview of project activities and progress, enabling project managers to monitor ongoing projects and access project management functionalities.
+
 ![SPMMS Project Manager Dashboard](screenshots/Project%20Manager%20Dashboard.png)
+
+**Product Owner Dashboard**
+
+Presents relevant project and backlog information, supporting the Product Owner in managing product requirements and overseeing backlog-related activities.
 
 ![SPMMS Product Owner Dashboard](screenshots/Product%20Owner%20Dashboard.png)
 
+**Scrum Master Dashboard**
+
+Displays information relevant to sprint activities and team progress, supporting the Scrum Master in monitoring Scrum practices and coordinating development activities.
+
 ![SPMMS Scrum Master Dashboard](screenshots/Scrum%20Master%20Dashboard.png)
+
+**Developer Dashboard**
+
+Provides developers with access to their assigned tasks and relevant project activities, helping them monitor their development responsibilities.
 
 ![SPMMS Developer Dashboard](screenshots/Developer%20Dashboard.png)
 
 ### 2. Project Management and Risk Prediction
+
+The project management module allows users to manage project information and monitor project details.
+
 ![Project Management](screenshots/Project%20Dashboard.png)
 
+The system also integrates a Python Flask REST API to expose the machine learning model, allowing SPMMS to obtain project risk predictions.
+
 ### 3. Product Backlog Management
-![Product Backlog Management](screenshots/Backlog%20Module%20UI.png.png)
+
+The product backlog management module supports the creation, organisation, and refinement of product backlog items. It enables the Product Owner to manage project requirements and user stories throughout the development process.
+
+![Product Backlog Management](screenshots/Backlog%20Module%20UI.png)
 
 ### 4. Project and Team Assignment
-![Project Assignment](screenshots/TeamAssignment.png)
+
+The assignment module facilitates the allocation of team members to projects based on their roles and responsibilities, supporting effective Scrum team organisation.
+
+![Project and Team Assignment](screenshots/TeamAssignment.png)
 
 ### 5. Sprint and Task Scheduling
+
+The sprint scheduling module supports sprint planning by organising development activities within defined sprint periods. It allows the Scrum team to coordinate scheduled work and manage sprint-related tasks.
+
 ![Sprint Scheduling](screenshots/Sprint%20UI.png)
 
 ### 6. Document Management
+
+The document management module provides a centralised interface for handling project-related documents, allowing users to organise and access relevant project documentation.
+
 ![Document Management](screenshots/Project%20Dashboard.png)
 
 ### 7. Project Analytics
-![Project Analytics 1](screenshots/Analytics%201.png)
 
-![Project Analytics 2](screenshots/Analytics%202.png)
+The project analytics module provides visual insights into project progress and team performance through analytical charts and metrics.
 
-### 8 Profile Management
+**Project Analytics – Overview**
+
+Presents project performance indicators and analytical visualisations to help users evaluate overall project progress.
+
+![Project Analytics Overview](screenshots/Analytics%201.png)
+
+**Project Analytics – Detailed Metrics**
+
+Provides additional analytical visualisations for monitoring sprint performance, team velocity, and other project-related metrics.
+
+![Project Analytics Detailed Metrics](screenshots/Analytics%202.png)
+
+### 8. Profile Management
+
+The profile management module allows users to view and update their personal account information, maintaining their user details within the system.
+
 ![Profile Management](screenshots/Profile.png)
+
 
 ## Database Design
 
