@@ -74,7 +74,7 @@ Integrates with the Gmail API to support automated email notifications and proje
 
 SPMMS adopts a four-layer Model-View-Controller (MVC) architecture, separating application responsibilities into distinct layers to improve modularity, maintainability, and overall system organization. The following diagram illustrates the system's architecture and the interactions between its layers.
 
-![Architecture Diagram](<img width="1064" height="494" alt="SPMMSArchitectralDiagram drawio " src="https://github.com/user-attachments/assets/137fbfd9-a6c1-4e7f-9684-b3268cd1374d" />)
+![Architecture Diagram](screenshots/SPMMSArchitectralDiagram.drawio%20.png)
 
 | Layer | Responsibility |
 |---|---|
@@ -85,11 +85,47 @@ SPMMS adopts a four-layer Model-View-Controller (MVC) architecture, separating a
 
 The application uses a modular structure to separate presentation, request handling, business logic, and database operations.
 
+## Application Interfaces
+
+The following screenshots showcase the user interfaces of SPMMS and highlight its core functionalities, including project management, product backlog refinement, sprint scheduling, task management, and project analytics.
+
+### 1. Dashboard
+![SPMMS Project Manager Dashboard](screenshots/Project%20Manager%20Dashboard.png)
+
+![SPMMS Product Owner Dashboard](screenshots/Product%20Owner%20Dashboard.png)
+
+![SPMMS Scrum Master Dashboard](screenshots/Scrum%20Master%20Dashboard.png)
+
+![SPMMS Developer Dashboard](screenshots/Developer%20Dashboard.png)
+
+### 2. Project Management and Risk Prediction
+![Project Management](screenshots/Project%20Dashboard.png)
+
+### 3. Product Backlog Management
+![Product Backlog Management](screenshots/Backlog%20Module%20UI.png.png)
+
+### 4. Project and Team Assignment
+![Project Assignment](screenshots/TeamAssignment.png)
+
+### 5. Sprint and Task Scheduling
+![Sprint Scheduling](screenshots/Sprint%20UI.png)
+
+### 6. Document Management
+![Document Management](screenshots/Project%20Dashboard.png)
+
+### 7. Project Analytics
+![Project Analytics 1](screenshots/Analytics%201.png)
+
+![Project Analytics 2](screenshots/Analytics%202.png)
+
+### 8 Profile Management
+![Profile Management](screenshots/Profile.png)
+
 ## Database Design
 
 The Entity Relationship Diagram (ERD) illustrates the database structure of SPMMS, including its entities, attributes, primary keys, foreign keys, and relationships.
 
-![SPMMS Entity Relationship Diagram](<img width="1711" height="1554" alt="SPMMSERD" src="https://github.com/user-attachments/assets/7b4e75ac-c8ae-4b21-b1eb-78e961dea7aa" />)
+![SPMMS Entity Relationship Diagram](screenshots/SPMMSERD.png)
 
 ## Technology Stack
 
